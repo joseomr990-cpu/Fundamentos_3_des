@@ -29,6 +29,8 @@ class GrafoArrays {
                 agregarVertice(extremos[1].trim());
             }
         }
+        
+        
         // Crear método para agregar aristas después de crear la tabla de vértices populateMatrizAdyacencia(origen);
              // Dividir el archivo de texto en lineas y procesar cada línea para agregar aristas 
              // Cada linea se separa en dos vértices y un peso, luego se llama al método agregarArista para agregarlas a la matriz de adyacencia

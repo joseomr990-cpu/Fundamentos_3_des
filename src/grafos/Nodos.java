@@ -37,7 +37,10 @@ public class Nodos {
        public ArrayList<Nodos> getAdyacentes() {
            return adyacentes;
        }
+       
        public int getPeso(){
            return peso;
        }
 }
+
+
